@@ -4,7 +4,7 @@
   "name": "Zoom",
   "description": "Join video meetings and collaborate online.",
   "version": "7.1.5.4332",
-  "image": "ghcr.io/containerpak/zoom@sha256:6d158d874afc5e5eaa65b4c1078348207310da42244062a1ce54d502863e1a2c",
+  "image": "ghcr.io/containerpak/zoom@sha256:d8de0c6163de3b7abed844ca8c169255228424debdf469c5db5c42b80a5e7819",
   "runtime_sources": [
     {
       "name": "zoom_amd64.deb",
